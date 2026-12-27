@@ -1,0 +1,820 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For Israa ❤️ | New Year 2027</title>
+
+  <style>
+
+/* NEW YEAR SURPRISE */
+#newYearSurprise {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  overflow-y: auto;
+  background: linear-gradient(135deg, #10091f, #32144b, #10091f);
+  text-align: center;
+  padding: 45px 18px;
+}
+
+#fireworks {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.surprise-content {
+  position: relative;
+  z-index: 2;
+  max-width: 650px;
+  margin: auto;
+  padding: 25px 10px;
+}
+
+#newYearSurprise h1 {
+  color: #ffda8a;
+  font-size: clamp(30px, 7vw, 55px);
+  margin: 25px 0;
+  animation: glow 2s infinite alternate;
+}
+
+.surprise-heart {
+  font-size: 65px;
+  animation: beat 1s infinite;
+}
+
+.surprise-intro {
+  color: #f8dced;
+  font-size: 19px;
+  line-height: 1.8;
+  margin: 20px auto;
+}
+
+.love-letter {
+  background: #ffffff12;
+  border: 1px solid #e5c47b;
+  border-radius: 20px;
+  padding: 25px;
+  margin: 30px auto;
+  color: #fff0df;
+  line-height: 2;
+  text-align: left;
+  font-size: 16px;
+}
+
+.secret-btn {
+  background: linear-gradient(135deg, #e9bd6d, #fff0bd);
+  color: #32144b;
+  border: none;
+  padding: 15px 28px;
+  border-radius: 30px;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+  margin: 20px;
+}
+
+#secretMessage {
+  display: none;
+  color: #ffda8a;
+  font-size: 21px;
+  line-height: 2;
+  padding: 25px;
+}
+
+@keyframes glow {
+  from { text-shadow: 0 0 10px #e9bd6d; }
+  to { text-shadow: 0 0 30px #ffcf70; }
+}
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      background: linear-gradient(135deg, #080d20, #25113a, #080d20);
+      color: white;
+      font-family: Georgia, serif;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      text-align: center;
+      overflow-x: hidden;
+      overflow-y: auto;
+    }
+
+    .container {
+      padding: 30px 20px;
+      width: 100%;
+      max-width: 650px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .heart {
+      font-size: 55px;
+      animation: beat 1.3s infinite;
+    }
+
+    h1 {
+      color: #ffd88a;
+      font-size: 38px;
+      margin: 20px 0;
+    }
+
+    .subtitle {
+      color: #f5dce9;
+      font-size: 18px;
+      line-height: 1.8;
+    }
+
+    .countdown {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      margin: 35px 0;
+      flex-wrap: wrap;
+    }
+
+    .time {
+      background: #ffffff12;
+      border: 1px solid #e8c47c66;
+      border-radius: 15px;
+      padding: 15px 12px;
+      min-width: 75px;
+    }
+
+    .time span {
+      display: block;
+      color: #ffd88a;
+      font-size: 27px;
+    }
+
+    .time small {
+      color: #eee;
+      font-size: 12px;
+    }
+
+    .message {
+      color: #ffd88a;
+      font-size: 20px;
+      margin-top: 25px;
+    }
+
+    @keyframes beat {
+      50% { transform: scale(1.2); }
+    }
+
+    .star {
+      position: absolute;
+      color: #ffe3a3;
+      animation: twinkle 3s infinite;
+    }
+
+    @keyframes twinkle {
+      50% { opacity: 0.2; }
+    }
+
+.memories {
+  display: none;
+  padding: 50px 15px;
+  text-align: center;
+  width: 100%;
+}
+
+.memories h2 {
+  color: #ffd88a;
+  font-size: 27px;
+  margin-bottom: 15px;
+}
+
+.memories-text {
+  color: #f5dce9;
+  margin-bottom: 30px;
+  line-height: 1.7;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  max-width: 600px;
+  margin: auto;
+}
+
+.gallery img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  border: 3px solid #d9b875;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px #0008;
+  transition: transform 0.4s;
+}
+
+.gallery img:hover {
+  transform: scale(1.04);
+}
+
+.memories-end {
+  color: #ffd88a;
+  margin-top: 30px;
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+@media (max-width: 400px) {
+  .gallery img {
+    height: 170px;
+  }
+}
+
+.surprise-gallery {
+  margin: 40px auto;
+  position: relative;
+  z-index: 3;
+}
+
+.surprise-gallery h2 {
+  color: #ffd88a;
+  margin-bottom: 12px;
+}
+
+.surprise-gallery p {
+  color: #f5dce9;
+  margin-bottom: 25px;
+}
+
+.surprise-gallery .gallery {
+  max-width: 550px;
+}
+
+.surprise-gallery img {
+  height: 230px;
+  object-fit: cover;
+}
+
+/* Fullscreen photo viewer */
+#photoViewer {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: rgba(10, 5, 25, 0.94);
+  justify-content: center;
+  align-items: center;
+  padding: 25px;
+}
+
+#photoViewer.active {
+  display: flex;
+}
+
+#photoViewer img {
+  display: block;
+  max-width: 92%;
+  max-height: 85vh;
+  object-fit: contain;
+  border: 2px solid #ffd88a;
+  border-radius: 14px;
+  box-shadow: 0 0 35px #d9a7ff66;
+  animation: photoAppear 0.3s ease;
+}
+
+#closeViewer {
+  position: absolute;
+  top: 20px;
+  right: 25px;
+  color: #ffd88a;
+  background: transparent;
+  border: none;
+  font-size: 40px;
+  cursor: pointer;
+}
+
+@keyframes photoAppear {
+  from {
+    opacity: 0;
+    transform: scale(0.85);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+#signatureReveal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  background: rgba(15, 5, 30, 0.96);
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  animation: signatureFade 0.8s ease;
+}
+
+#signatureReveal.show {
+  display: flex;
+}
+
+#signatureReveal img {
+  width: min(900px, 95%);
+  max-height: 82vh;
+  object-fit: contain;
+  border-radius: 14px;
+  box-shadow: 0 0 35px #d9a7ff80;
+  animation: signatureGlow 2.5s ease-in-out infinite alternate;
+  transition: transform 0.4s;
+}
+
+#closeSignature {
+  position: absolute;
+  top: 18px;
+  right: 25px;
+  border: 0;
+  background: transparent;
+  color: #ffd88a;
+  font-size: 42px;
+  cursor: pointer;
+}
+
+@keyframes signatureFade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes signatureGlow {
+  from {
+    box-shadow: 0 0 20px #d9a7ff55, 0 0 10px #ffd88a33;
+  }
+  to {
+    box-shadow: 0 0 45px #d9a7ff99, 0 0 30px #ffd88a88;
+  }
+}
+
+.floating-heart {
+  position: absolute;
+  bottom: 10%;
+  left: var(--x);
+  font-size: var(--size);
+  pointer-events: none;
+  animation: floatHeart var(--duration) ease-in-out forwards;
+  opacity: 0;
+}
+
+@keyframes floatHeart {
+  0% {
+    transform: translateY(0) scale(0.6) rotate(0deg);
+    opacity: 0;
+  }
+  15% { opacity: 1; }
+  100% {
+    transform: translateY(-75vh) scale(1.2) rotate(25deg);
+    opacity: 0;
+  }
+}
+
+.signature-caption {
+  position: absolute;
+  bottom: 7%;
+  left: 0;
+  width: 100%;
+  color: #ffd88a;
+  text-align: center;
+  font-style: italic;
+  letter-spacing: 1px;
+  text-shadow: 0 0 12px #ffd88a88;
+}
+
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+    <div class="heart">❤️</div>
+
+    <h1>ISRAA, MY LOVE</h1>
+
+    <p class="subtitle">
+      A new year is coming...<br>
+      And I want to start it with you.
+    </p>
+
+    <div class="countdown" id="countdown">
+      <div class="time">
+        <span id="days">00</span>
+        <small>DAYS</small>
+      </div>
+
+      <div class="time">
+        <span id="hours">00</span>
+        <small>HOURS</small>
+      </div>
+
+      <div class="time">
+        <span id="minutes">00</span>
+        <small>MINUTES</small>
+      </div>
+
+      <div class="time">
+        <span id="seconds">00</span>
+        <small>SECONDS</small>
+      </div>
+    </div>
+
+    <div class="message" id="message">
+      Something beautiful is waiting for you... ✨
+    </div>
+  </div>
+
+<section class="memories">
+  <h2>OUR BEAUTIFUL MEMORIES ❤️</h2>
+
+  <p class="memories-text">
+    Every picture tells a story,
+    and every story reminds me of you.
+  </p>
+
+  <div class="gallery">
+
+    <img src="photo1.jpeg.JPG" alt="Our memory 1">
+    <img src="photo2.jpeg.JPG" alt="Our memory 2">
+    <img src="photo3.jpeg.JPG" alt="Our memory 3">
+    <img src="photo4.jpeg.JPG" alt="Our memory 4">
+    <img src="photo5.jpeg.JPG" alt="Our memory 5">
+    <img src="photo6.jpeg.JPG" alt="Our memory 6">
+    <img src="photo7.jpeg.JPG" alt="Our memory 7">
+    <img src="photo8.jpeg.JPG" alt="Our memory 8">
+    <img src="photo9.jpeg.JPG" alt="Our memory 9">
+    <img src="photo10.jpeg.JPG" alt="Our memory 10">
+
+  </div>
+
+  <p class="memories-end">
+    Every moment with you is a memory
+    I wish to keep forever. ❤️
+  </p>
+</section>
+
+<!-- NEW YEAR SURPRISE -->
+<section id="newYearSurprise">
+
+  <canvas id="fireworks"></canvas>
+
+  <div class="surprise-content">
+
+    <div class="surprise-heart">❤️</div>
+
+    <h1>HAPPY NEW YEAR 2027</h1>
+
+    <h2 style="color:#ffd88a;">
+      ISRAA, MY LOVE
+    </h2>
+
+    <p class="surprise-intro">
+      A new year, a new chapter,
+      and still the same person
+      I want beside me. ❤️
+    </p>
+
+<div class="surprise-gallery">
+  <h2>OUR BEAUTIFUL MEMORIES ❤️</h2>
+
+  <p>Every picture is a little piece of my heart.</p>
+
+  <div class="gallery">
+    <img src="photo1.jpeg.JPG" alt="Memory 1">
+    <img src="photo2.jpeg.JPG" alt="Memory 2">
+    <img src="photo3.jpeg.JPG" alt="Memory 3">
+    <img src="photo4.jpeg.JPG" alt="Memory 4">
+    <img src="photo5.jpeg.JPG" alt="Memory 5">
+    <img src="photo6.jpeg.JPG" alt="Memory 6">
+    <img src="photo7.jpeg.JPG" alt="Memory 7">
+    <img src="photo8.jpeg.JPG" alt="Memory 8">
+    <img src="photo9.jpeg.JPG" alt="Memory 9">
+    <img src="photo10.jpeg.JPG" alt="Memory 10">
+  </div>
+</div>
+
+   
+<div class="love-letter">
+
+  <h2 style="color:#ffd88a; text-align:center;">
+    To My Beautiful Israa ❤️
+  </h2>
+
+  <p>
+    Before this year begins, I want to tell you
+    something from the bottom of my heart.
+  </p>
+
+  <p>
+    Having you in my life makes even the simplest
+    moments feel special. Sometimes, just talking
+    to you or seeing your smile is enough to make
+    my entire day better.
+  </p>
+
+  <p>
+    I may not always find the perfect words to
+    describe what you mean to me, but I hope you
+    always feel how important you are in my life.
+  </p>
+
+  <p>
+    I don't know what the future holds for us,
+    but I wish for a year filled with happiness,
+    beautiful memories, endless laughter,
+    and moments we will never forget.
+  </p>
+
+  <p>
+    I hope all your dreams come true, and I hope
+    I get to be beside you through the beautiful
+    moments that are waiting for you.
+  </p>
+
+  <p>
+    No matter how many days pass or how many
+    years begin, I hope we never stop creating
+    beautiful memories together.
+  </p>
+
+  <p style="text-align:center; color:#ffd88a;">
+    Happy New Year, my beautiful Israa. ❤️
+    <br><br>
+    You are my favorite part of this story.
+    <br>
+    With all my love. ❤️
+  </p>
+
+</div>
+
+
+    <button class="secret-btn" id="secretButton">
+      OPEN YOUR SECRET MESSAGE 💌
+    </button>
+
+    <div id="secretMessage">
+      You are one of my favorite parts of life.
+      I hope we create a thousand more memories
+      together. I love you, Israa. ❤️
+    </div>
+
+    <p style="color:#d9b875; margin-top:35px;">
+      Made with love, just for you. ❤️
+    </p>
+
+  </div>
+</section>
+
+  <script>
+    
+   
+const target = new Date("2027-01-01T00:00:00+01:00");
+
+let celebrationStarted = false;
+
+function startCelebration() {
+  if (celebrationStarted) return;
+
+  celebrationStarted = true;
+
+  document.getElementById("countdown").style.display = "none";
+  document.getElementById("message").style.display = "none";
+
+  document.getElementById("newYearSurprise").style.display = "block";
+
+  startFireworks();
+}
+
+function updateCountdown() {
+  const now = new Date();
+  const difference = target - now;
+
+  if (difference <= 0) {
+    startCelebration();
+    return;
+  }
+
+  document.getElementById("days").textContent =
+    Math.floor(difference / 86400000);
+
+  document.getElementById("hours").textContent =
+    Math.floor((difference / 3600000) % 24);
+
+  document.getElementById("minutes").textContent =
+    Math.floor((difference / 60000) % 60);
+
+  document.getElementById("seconds").textContent =
+    Math.floor((difference / 1000) % 60);
+}
+
+document.getElementById("secretButton").addEventListener("click", function() {
+  document.getElementById("secretMessage").style.display = "block";
+  this.style.display = "none";
+});
+
+// FIREWORKS
+function startFireworks() {
+  const canvas = document.getElementById("fireworks");
+  const ctx = canvas.getContext("2d");
+
+  canvas.width = window.innerWidth;
+  canvas.height = window.innerHeight;
+
+  window.addEventListener("resize", () => {
+    canvas.width = window.innerWidth;
+    canvas.height = window.innerHeight;
+  });
+
+  let particles = [];
+
+  function createFirework() {
+    const x = Math.random() * canvas.width;
+    const y = Math.random() * canvas.height * 0.55;
+    const colors = ["#ffd700", "#ffb6c1", "#ffffff", "#d9a7ff"];
+
+    for (let i = 0; i < 65; i++) {
+      const angle = Math.random() * Math.PI * 2;
+      const speed = Math.random() * 4 + 1;
+
+      particles.push({
+        x: x,
+        y: y,
+        vx: Math.cos(angle) * speed,
+        vy: Math.sin(angle) * speed,
+        life: 100,
+        color: colors[Math.floor(Math.random() * colors.length)]
+      });
+    }
+  }
+
+  function animate() {
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+    if (Math.random() < 0.07) {
+      createFirework();
+    }
+
+    particles.forEach((p) => {
+      p.x += p.vx;
+      p.y += p.vy;
+      p.vy += 0.025;
+      p.life--;
+
+      ctx.globalAlpha = Math.max(0, p.life / 100);
+      ctx.fillStyle = p.color;
+      ctx.beginPath();
+      ctx.arc(p.x, p.y, 2, 0, Math.PI * 2);
+      ctx.fill();
+    });
+
+    ctx.globalAlpha = 1;
+
+    particles = particles.filter(p => p.life > 0);
+
+    requestAnimationFrame(animate);
+  }
+
+  animate();
+}
+
+updateCountdown();
+setInterval(updateCountdown, 1000);
+
+  
+  </script>
+
+<div id="photoViewer" aria-label="Photo viewer">
+  <button id="closeViewer" aria-label="Close photo">&times;</button>
+  <img id="fullPhoto" src="" alt="Our memory">
+</div>
+
+<script>
+const photoViewer = document.getElementById("photoViewer");
+const fullPhoto = document.getElementById("fullPhoto");
+const closeViewer = document.getElementById("closeViewer");
+
+// Make every gallery photo clickable
+document.querySelectorAll(".gallery img").forEach((photo) => {
+  photo.style.cursor = "zoom-in";
+
+  photo.addEventListener("click", () => {
+    fullPhoto.src = photo.src;
+    fullPhoto.alt = photo.alt;
+    photoViewer.classList.add("active");
+    document.body.style.overflow = "hidden";
+  });
+});
+
+// Close using the X button
+function closePhotoViewer() {
+  photoViewer.classList.remove("active");
+  document.body.style.overflow = "";
+  fullPhoto.src = "";
+}
+
+closeViewer.addEventListener("click", closePhotoViewer);
+
+// Close by clicking the dark background
+photoViewer.addEventListener("click", (event) => {
+  if (event.target === photoViewer) {
+    closePhotoViewer();
+  }
+});
+
+// Close with Escape
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape") {
+    closePhotoViewer();
+  }
+});
+</script>
+
+<div id="signatureReveal">
+  <button id="closeSignature" aria-label="Close">&times;</button>
+  <img src="signature-love.png" alt="My handwritten love message for Israa">
+  <p class="signature-caption">
+    Every word comes from my heart. ❤️
+  </p>
+</div>
+
+<script>
+const signatureReveal = document.getElementById("signatureReveal");
+const closeSignature = document.getElementById("closeSignature");
+
+// Find the existing secret-message button
+const secretButton = [...document.querySelectorAll("button")]
+  .find(button =>
+    button.textContent.toLowerCase().includes("open your secret message")
+  );
+
+if (secretButton) {
+  secretButton.addEventListener("click", () => {
+    signatureReveal.classList.add("show");
+  });
+}
+
+closeSignature.addEventListener("click", () => {
+  signatureReveal.classList.remove("show");
+});
+
+signatureReveal.addEventListener("click", event => {
+  if (event.target === signatureReveal) {
+    signatureReveal.classList.remove("show");
+  }
+});
+
+document.addEventListener("keydown", event => {
+  if (event.key === "Escape") {
+    signatureReveal.classList.remove("show");
+  }
+});
+
+let heartTimer;
+
+function startFloatingHearts() {
+  clearInterval(heartTimer);
+
+  heartTimer = setInterval(() => {
+    if (!signatureReveal.classList.contains("show")) {
+      clearInterval(heartTimer);
+      return;
+    }
+
+    const heart = document.createElement("span");
+    heart.className = "floating-heart";
+    heart.textContent = Math.random() > 0.5 ? "❤️" : "💗";
+
+    heart.style.setProperty("--x", Math.random() * 90 + 5 + "%");
+    heart.style.setProperty("--size", 14 + Math.random() * 20 + "px");
+    heart.style.setProperty("--duration", 3 + Math.random() * 3 + "s");
+
+    signatureReveal.appendChild(heart);
+
+    setTimeout(() => heart.remove(), 6500);
+  }, 450);
+}
+
+secretButton.addEventListener("click", startFloatingHearts);
+
+closeSignature.addEventListener("click", () => {
+  clearInterval(heartTimer);
+});
+
+</script>
+
+</body>
+</html>
